@@ -11,5 +11,5 @@ def get_smartphones():
 
 @register.inclusion_tag()
 def show_smartphones('list_categories.html'):
-    smartphone = views.phone_id
+     smartphone = views.phone_id
     return {'smartphones': smartphone}
