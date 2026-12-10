@@ -7,10 +7,6 @@
 <table>
     <tr><td> </td><td>  <a href = "{% url 'contact' %}"  > Обратная связь</a>  </td></tr>
 </table>
-    {% for brand in smartphones %}
-    <li>
-        <a href = "{% url 'show' brand.id %}"  > {{ brand.name }}</a>
-    </li>
-    {% endfor %}
+    {% show_smartphones %}
 </div>
 {% endblock %}

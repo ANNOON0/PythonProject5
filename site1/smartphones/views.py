@@ -2,10 +2,7 @@ from django.shortcuts import render
 
 
 def home(request):
-    phone_id = [
-        {'id': 1, 'name': 'vivo'},
-        {'id': 2, 'name': 'samsung'},
-    ]
+
     return render(request, 'home.html')
 def contact(request):
     if request.POST:

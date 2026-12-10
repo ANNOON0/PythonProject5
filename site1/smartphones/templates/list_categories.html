@@ -1,0 +1,5 @@
+{% for brand in smartphones %}
+    <li>
+        <a href = "{% url 'show' brand.id %}"  > {{ brand.name }}</a>
+    </li>
+{% endfor %}
