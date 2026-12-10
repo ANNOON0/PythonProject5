@@ -1,0 +1,16 @@
+
+{% extends 'base.html' %}
+{% load smartphones_tags %}
+{% block content %}
+<div>
+{% get_smartphones as smartphones %}
+<table>
+    <tr><td> </td><td>  <a href = "{% url 'contact' %}"  > Обратная связь</a>  </td></tr>
+</table>
+    {% for brand in smartphones %}
+    <li>
+        <a href = "{% url 'show' phone_id.id %}"  > Обратная связь</a>
+    </li>
+    {% endfor %}
+</div>
+{% endblock %}
