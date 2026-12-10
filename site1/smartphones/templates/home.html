@@ -9,7 +9,7 @@
 </table>
     {% for brand in smartphones %}
     <li>
-        <a href = "{% url 'show' phone_id.id %}"  > Обратная связь</a>
+        <a href = "{% url 'show' brand.id %}"  > {{ brand.name }}</a>
     </li>
     {% endfor %}
 </div>

@@ -13,7 +13,7 @@ def contact(request):
             f.write(f"{request.POST.get('name')}:  {request.POST.get('message').replace('\r', '')}")
 
     return render(request, 'contact.html')
-def show(request ):
+def show(request, brand_id):
     return home(request)
 
 phone_id = [
